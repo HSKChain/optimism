@@ -19,6 +19,7 @@ alloy-evm.workspace = true
 alloy-op-evm.workspace = true
 op-revm.workspace = true
 revm.workspace = true
+hsk-h20-config.workspace = true
 
 # kona
 kona-preimage = { workspace = true, features = ["serde", "rkyv"] }
@@ -49,6 +50,8 @@ cfg-if.workspace = true
 sp1_bls12_381.workspace = true
 
 [dev-dependencies]
+alloy-trie = { workspace = true, features = ["ethereum"] }
+hsk-h20-precompiles = { workspace = true, features = ["std"] }
 kona-interop = { workspace = true, features = ["test-utils"] }
 rand = { workspace = true, features = ["thread_rng"] }
 serde_json.workspace = true

@@ -99,9 +99,17 @@ pub trait WitnessExecutor {
         let boot = &claims.first;
         revm::precompile::install_crypto(CustomCrypto);
 
+        let h20_config = boot
+            .rollup_config
+            .h20_config()
+            .map_err(|err| anyhow!("invalid H20 config: {err}"))?;
+        // `boot` comes from `boots.first()` (a reference), so clone rather than move.
         let rollup_config = Arc::new(boot.rollup_config.clone());
 
-        let evm_factory = PostExecEvmFactoryAdapter::new(ZkvmOpEvmFactory);
+        let evm_factory = PostExecEvmFactoryAdapter::new(
+            ZkvmOpEvmFactory::new()
+                .with_h20_config(rollup_config.l2_chain_id.id(), h20_config),
+        );
         let executor = KonaExecutor::new(
             rollup_config.as_ref(),
             l2_provider.clone(),

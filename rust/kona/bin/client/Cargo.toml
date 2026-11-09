@@ -42,6 +42,7 @@ revm.workspace = true
 op-revm.workspace = true
 alloy-op-evm.workspace = true
 alloy-evm = { workspace = true }
+hsk-h20-config.workspace = true
 
 # General
 lru.workspace = true
@@ -59,6 +60,9 @@ kona-preimage = { workspace = true, features = ["std"] }
 # Package-scoped test builds otherwise get the no_std busy-poll `block_on`.
 kona-proof = { workspace = true, features = ["std"] }
 sha2.workspace = true
+hsk-h20-precompiles = { workspace = true, features = ["std"] }
+alloy-sol-types.workspace = true
+alloy-trie = { workspace = true, features = ["ethereum"] }
 
 [features]
 default = [ "client-tracing" ]

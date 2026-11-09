@@ -12,6 +12,10 @@ categories = ["cryptography", "cryptography::cryptocurrencies"]
 [workspace]
 resolver = "2"
 members = [
+  "h20/config",
+  "h20/precompile-macros",
+  "h20/precompile-storage",
+  "h20/precompiles",
   # Kona
   "kona/bin/*",
   "kona/crates/proof/*",
@@ -270,6 +274,11 @@ incremental = false
 [workspace.dependencies]
 # Shared OP Stack binary build/version metadata
 op-version = { path = "op-version" }
+
+hsk-h20-config = { path = "h20/config", default-features = false }
+h20-precompile-macros = { path = "h20/precompile-macros" }
+h20-precompile-storage = { path = "h20/precompile-storage", default-features = false }
+hsk-h20-precompiles = { path = "h20/precompiles", default-features = false }
 
 # ==================== KONA INTERNAL CRATES ====================
 # Binaries
