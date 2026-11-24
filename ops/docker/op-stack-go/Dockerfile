@@ -259,11 +259,15 @@ RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache
 # The Rust version must match rust/rust-toolchain.toml. We don't use "latest" to ensure reproducibility
 FROM --platform=$BUILDPLATFORM rust:1.99.1 AS kona-host-builder
 ARG TARGETARCH
-# Install build dependencies and cross-compilation toolchains
+# Install build dependencies and cross-compilation toolchains.
+# libclang-dev: rocksdb bindgen. clang alone does not ship libclang.so.
+# cmake: aws-lc-sys builds from source.
 RUN apt-get -o Acquire::Retries=8 update && apt-get -o Acquire::Retries=8 install -y --no-install-recommends \
   build-essential \
+  cmake \
   libssl-dev \
   clang \
+  libclang-dev \
   pkg-config \
   gcc-aarch64-linux-gnu \
   gcc-x86-64-linux-gnu \
