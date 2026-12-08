@@ -207,6 +207,8 @@
           "SuperchainTime": null,
           "DataAvailabilityType": "eth-da",
           "l2_chain_id": 177,
+          "h20_time": 1797231600,
+          "h20_activation_admin": "0xd76d187d9d142fccc4446fbb1f0851508c2e892b",
           "batch_inbox_address": "0x0004cb44c80b6fbf8ceb1d80af688c9f7c0b2ab5",
           "block_time": 2,
           "seq_window_size": 3600,
@@ -217,7 +219,10 @@
             "delta_time": 0,
             "ecotone_time": 0,
             "fjord_time": 0,
-            "granite_time": 0
+            "granite_time": 0,
+            "holocene_time": 1785306600,
+            "isthmus_time": 1785306900,
+            "jovian_time": 1785307200
           },
           "optimism": {
             "eip1559Elasticity": 6,
