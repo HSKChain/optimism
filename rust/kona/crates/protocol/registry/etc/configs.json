@@ -4774,6 +4774,74 @@
           }
         }
       ]
+    },
+    {
+      "name": "hsk-sepolia",
+      "config": {
+        "name": "HashKey Chain Testnet",
+        "l1": {
+          "chain_id": 11155111,
+          "public_rpc": "https://ethereum-sepolia-rpc.publicnode.com",
+          "explorer": "https://sepolia.etherscan.io"
+        },
+        "hardforks": {},
+        "superchain_config_addr": "0x8c40a3847301926ec17de95602216758eee25a71"
+      },
+      "chains": [
+        {
+          "Name": "HashKey Chain Testnet",
+          "PublicRPC": "https://testnet.hsk.xyz",
+          "SequencerRPC": "",
+          "Explorer": "https://testnet-explorer.hskchain.net",
+          "GovernedByOptimism": false,
+          "DataAvailabilityType": "eth-da",
+          "l2_chain_id": 133,
+          "h20_time": 1796194800,
+          "h20_activation_admin": "0x6d0FdA4aFE51973c8b49F36958463753d80fe44f",
+          "batch_inbox_address": "0xff00000000000000000000000000000000111185",
+          "block_time": 2,
+          "seq_window_size": 3600,
+          "max_sequencer_drift": 1800,
+          "hardfork_configuration": {
+            "regolith_time": 0,
+            "canyon_time": 0,
+            "delta_time": 0,
+            "ecotone_time": 0,
+            "fjord_time": 0,
+            "granite_time": 1783578600,
+            "holocene_time": 1783578900,
+            "isthmus_time": 1783579200,
+            "jovian_time": 1783579500,
+            "pectra_blob_schedule_time": 1744696800
+          },
+          "optimism": {
+            "eip1559Elasticity": 10,
+            "eip1559Denominator": 50,
+            "eip1559DenominatorCanyon": 250
+          },
+          "genesis": {
+            "l1": {
+              "number": 6465408,
+              "hash": "0xc1021948dbdd0966c38a8d0511ac3f5d818bb1b7a2d263697d05b2bf08e01321"
+            },
+            "l2": {
+              "number": 0,
+              "hash": "0x656cb2200b3dd0ac9434a86aa8db62fe1a0f317be4086cc5fe80c7c36645ed8c"
+            },
+            "l2_time": 1723186656,
+            "system_config": {
+              "batcherAddr": "0x537dd15b862774c09fd372ff1362574882c8562c",
+              "overhead": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "scalar": "0x0100000000000000000000000000000000000000000000000000000000013880",
+              "gasLimit": 30000000
+            }
+          },
+          "Addresses": {
+            "OptimismPortalProxy": "0x8dc71d4d25c415c0a9f11ef57bd64ca208531645",
+            "SystemConfigProxy": "0x62163c0c9479b4b202efa52bf8bd9cbbedd9042f"
+          }
+        }
+      ]
     }
   ]
 }
